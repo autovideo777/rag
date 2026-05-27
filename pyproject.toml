@@ -1,0 +1,14 @@
+[project]
+name = "minimal-rag-project"
+version = "0.1.0"
+description = "A dependency-light local RAG demo with chunking, TF-IDF retrieval, and an OpenAI-compatible generation hook."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+rag-demo = "rag_project.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["rag_project*"]
+
