@@ -1,0 +1,12 @@
+{"question": "How do I apply for remote work?", "relevant_sources": ["company_faq.md"], "ground_truth": "Apply in the system one day in advance with the reason and planned work."}
+{"question": "远程办公需要怎么申请？", "relevant_sources": ["company_faq.md"], "ground_truth": "提前一天在系统申请，说明原因和工作内容。"}
+{"question": "报销大概多久到账？", "relevant_sources": ["company_faq.md"], "ground_truth": "主管审批后财务五个工作日内处理。"}
+{"question": "What are the four steps of a minimal RAG system?", "relevant_sources": ["rag_notes.md"], "ground_truth": "Load, chunk, index/retrieve, generate."}
+{"question": "What is Reciprocal Rank Fusion and what is k for?", "relevant_sources": ["hybrid_search.md"], "ground_truth": "RRF fuses ranked lists; a doc at rank r contributes 1/(k+r), k≈60 damps lower ranks."}
+{"question": "Why combine BM25 with dense retrieval?", "relevant_sources": ["hybrid_search.md"], "ground_truth": "BM25 catches exact keywords; dense catches paraphrases/synonyms."}
+{"question": "Which metrics measure RAG retrieval quality?", "relevant_sources": ["evaluation.md"], "ground_truth": "Recall@k, Precision@k, MRR, nDCG@k, MAP."}
+{"question": "What does faithfulness measure in RAG evaluation?", "relevant_sources": ["evaluation.md"], "ground_truth": "Whether the answer's claims are supported by the retrieved context."}
+{"question": "Is multi-factor authentication required, and for what?", "relevant_sources": ["security_policy.md"], "ground_truth": "Yes — for email, VPN, and the code repository."}
+{"question": "How quickly must a security incident be reported?", "relevant_sources": ["security_policy.md"], "ground_truth": "Within one hour of discovery."}
+{"question": "Where do I get my laptop on the first day?", "relevant_sources": ["onboarding.md"], "ground_truth": "From the IT desk on the 3rd floor."}
+{"question": "How long does the new-hire mentorship last?", "relevant_sources": ["onboarding.md"], "ground_truth": "90 days."}

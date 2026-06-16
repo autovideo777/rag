@@ -1,14 +1,38 @@
 [project]
 name = "minimal-rag-project"
-version = "0.1.0"
-description = "A dependency-light local RAG demo with chunking, TF-IDF retrieval, and an OpenAI-compatible generation hook."
+version = "0.2.0"
+description = "Hybrid RAG (BM25 + dense + RRF) with reranking, multi-query, citation-grounded generation, and an evaluation harness."
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = []
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.23",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn[standard]>=0.27", "pydantic>=2"]
+ui = ["streamlit>=1.30"]
+anthropic = ["anthropic>=0.40"]
+st = ["sentence-transformers>=2.2"]
+dev = ["pytest>=7", "ruff>=0.4"]
+all = [
+    "fastapi>=0.110", "uvicorn[standard]>=0.27", "pydantic>=2",
+    "streamlit>=1.30", "anthropic>=0.40", "pytest>=7", "ruff>=0.4",
+]
 
 [project.scripts]
 rag-demo = "rag_project.cli:main"
 
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [tool.setuptools.packages.find]
 include = ["rag_project*"]
 
+[tool.ruff]
+line-length = 110
+target-version = "py39"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

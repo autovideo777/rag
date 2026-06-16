@@ -1,5 +1,10 @@
 __pycache__/
 *.pyc
 .env
-storage/*.json
-
+storage/
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
