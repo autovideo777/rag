@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.git/
+.github/
+storage/
+tests/
+app/
+*.md
+!README.md
+.venv/
